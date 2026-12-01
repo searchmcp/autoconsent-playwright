@@ -109,7 +109,7 @@ This repo ships a **GitHub Actions** workflow (`.github/workflows/release.yml`) 
 
 Trigger it from the **Actions** tab (workflow_dispatch).
 
-**Last release:** <!--LAST_RELEASE-->v1.16.0 on 2026-11-01<!--/LAST_RELEASE-->
+**Last release:** <!--LAST_RELEASE-->v1.17.0 on 2026-12-01<!--/LAST_RELEASE-->
 
 ---
 
